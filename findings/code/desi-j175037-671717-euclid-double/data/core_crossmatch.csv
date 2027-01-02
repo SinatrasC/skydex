@@ -1,0 +1,5 @@
+catalog,radius_arcsec,n,status
+first,10,0.0,returned
+xmmssc,10,0.0,returned
+csc,10,0.0,returned
+VLASS,10,,"catalogue response empty, image measured separately"

@@ -1,0 +1,51 @@
+TARGETID,ra,dec,z,mp,jitter,pair,prior,VIS,reason
+-8747574010268,6.662363,3.597361,3.16,False,True,False,no match in partial check,nonblank,no two stationary Gaia sources or robust compact double established
+-8519581980280,228.094536,44.44066,2.192448,False,False,True,no match in partial check,nonblank,separation above 2 arcsec
+-8504575180959,215.514742,42.351203,2.048024,False,True,False,no match in partial check,nonblank,no two stationary Gaia sources or robust compact double established
+-8504575180865,214.916862,42.675264,0.468845,False,True,False,no match in partial check,nonblank,no two stationary Gaia sources or robust compact double established
+-8501575190915,216.385093,44.293542,2.089056,False,True,False,no match in partial check,nonblank,no two stationary Gaia sources or robust compact double established
+-7236566050691,35.109537,-4.273246,0.331,False,True,False,no match in partial check,no cutout,no useful VIS in checked products
+-7236566050336,34.977593,-5.82285,0.322,False,True,False,no match in partial check,no cutout,no useful VIS in checked products
+-6973567410889,189.694506,64.810168,1.56,False,True,True,cdagn,no cutout,published galaxy-on-quasar superposition J1238+6448
+-6973567410818,189.013821,64.503808,2.175,True,False,False,no match in partial check,nonblank,significant proper motion in at least one component
+-6059560930302,214.201251,41.94956,2.916,False,True,False,no match in partial check,blank,no useful VIS in checked products
+-4388555360710,37.275199,-5.241384,3.174,False,True,False,no match in partial check,no cutout,no useful VIS in checked products
+2782233408569352,154.757262264602,67.230567762134,2.7838406,False,False,True,sky:j1019-6713-lens-candidate,nonblank,"Skydex J1019+6713, separation above 2 arcsec"
+39627357253804312,34.355318022624,-17.998789274793,0.346014065,False,True,False,no match in partial check,no cutout,no useful VIS in checked products
+39627899556335685,7.950568596054,4.782892293559,2.19731936,False,True,False,no match in partial check,blank,no useful VIS in checked products
+39633127315868026,214.198775392689,42.853409893734,0.348271249,False,True,False,no match in partial check,nonblank,no two stationary Gaia sources or robust compact double established
+39633127542359658,232.429869017483,42.691317042291,0.318850093,False,True,False,no match in partial check,blank,no useful VIS in checked products
+39633153651900490,212.037311671802,44.364369317515,0.322584591,False,True,False,no match in partial check,nonblank,no two stationary Gaia sources or robust compact double established
+39633282664497652,214.588953535369,52.287267957789,0.357467796,False,True,False,no match in partial check,nonblank,no two stationary Gaia sources or robust compact double established
+39633293712294159,215.198108870036,52.968510136955,1.57448692,False,True,False,no match in partial check,nonblank,"Gaia neighbour offset 2.02 arcsec, galaxy classification"
+39633297357144299,215.773927335436,53.373914354937,2.0062129,False,True,False,no match in partial check,nonblank,no two stationary Gaia sources or robust compact double established
+39633304558765713,214.682005274893,53.860729910086,1.58942216,False,True,False,no match in partial check,blank,no useful VIS in checked products
+39633315673671108,261.552914074752,54.551916623953,2.22613702,False,True,False,no match in partial check,blank,no useful VIS in checked products
+39633332950008932,257.052727175582,55.778841320424,0.313834479,False,True,False,no match in partial check,nonblank,no two stationary Gaia sources or robust compact double established
+39633333126172762,275.867679983646,55.867869762563,0.370710502,False,True,False,no match in partial check,blank,no useful VIS in checked products
+39633336401920454,262.907252307358,55.953434417869,1.77828348,True,False,False,no match in partial check,nonblank,significant proper motion in at least one component
+39633349706253633,255.066731716122,57.01941954367,1.58654049,False,True,False,no match in partial check,nonblank,no two stationary Gaia sources or robust compact double established
+39633359533510122,258.299519673903,57.639262914334,0.304047496,False,True,False,no match in partial check,blank,no useful VIS in checked products
+39633381650073042,262.059572953449,59.520016526436,1.81272001,True,False,False,no match in partial check,nonblank,significant proper motion in at least one component
+39633387899588082,278.808156980589,59.893291064681,0.456113092,False,True,False,no match in partial check,nonblank,no two stationary Gaia sources or robust compact double established
+39633411316385071,268.569435639069,61.934581336943,2.12650788,False,True,False,no match in partial check,blank,no useful VIS in checked products
+39633415993034658,144.681393485051,62.580580082635,2.26155484,False,True,False,no match in partial check,nonblank,no two stationary Gaia sources or robust compact double established
+39633416945143290,267.176716383155,62.486382428469,1.66843335,True,False,False,gqml,nonblank,significant proper motion in at least one component
+39633425262446014,269.628548815091,63.322388512778,0.379656892,False,True,False,no match in partial check,nonblank,no two stationary Gaia sources or robust compact double established
+39633427971965181,268.640643078242,63.41137007674,3.2452792,False,True,False,no match in partial check,nonblank,no two stationary Gaia sources or robust compact double established
+39633441217578429,270.49748278454,64.677885172388,0.380589601,False,True,False,no match in partial check,nonblank,"extended low-z system, secondary sensitive to host model"
+39633447995573276,146.104089683955,65.391022246667,0.993619189,False,True,False,no match in partial check,nonblank,no two stationary Gaia sources or robust compact double established
+39633460335215308,148.665212122554,66.648962663234,0.313234122,False,True,False,no match in partial check,nonblank,no two stationary Gaia sources or robust compact double established
+39633465863308900,267.654637913691,67.288003463864,2.21382588,False,True,False,no match in partial check,nonblank,"compact double, one blended DESI spectrum and one Gaia source, nature unconfirmed"
+39633470535764360,272.726060071563,67.754250714027,0.352784616,False,True,False,no match in partial check,nonblank,no two stationary Gaia sources or robust compact double established
+39633478815319064,154.839365813096,68.824637291595,0.370091795,False,True,False,no match in partial check,nonblank,"extended low-z system, secondary sensitive to host model"
+39633483856875288,268.209253526246,69.223912976832,0.306971125,False,True,False,no match in partial check,blank,no useful VIS in checked products
+39633495558983112,134.798887869732,70.798458297934,2.18450729,False,True,False,no match in partial check,blank,no useful VIS in checked products
+39633495563176266,135.260727427181,70.738241917589,0.648660049,False,True,False,no match in partial check,nonblank,no two stationary Gaia sources or robust compact double established
+39633495709976095,161.503598952708,70.862948225243,0.345479286,False,True,False,no match in partial check,nonblank,no two stationary Gaia sources or robust compact double established
+39633495793862071,176.531141219594,70.821873437158,0.38403972,False,True,False,no match in partial check,nonblank,no two stationary Gaia sources or robust compact double established
+39633514554982980,163.855405201702,73.361386168739,0.336313086,False,True,False,no match in partial check,nonblank,no two stationary Gaia sources or robust compact double established
+39633514630481032,179.396546303197,73.177268147063,0.511379639,False,False,True,cdagn he mgqpc,nonblank,"known H 1154+734 pair, same two Gaia IDs"
+39633514630481036,179.397590949796,73.176926149141,0.514849085,False,False,True,cdagn he mgqpc,nonblank,"known H 1154+734 pair, same two Gaia IDs"
+39633516245290202,152.858360218182,73.585304052523,0.313024983,False,True,False,no match in partial check,nonblank,no two stationary Gaia sources or robust compact double established
+39633524692617706,177.889012889043,74.731861071806,0.356051899,False,True,False,no match in partial check,nonblank,no two stationary Gaia sources or robust compact double established
