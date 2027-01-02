@@ -1,0 +1,90 @@
+{
+  "as_of": "2026-12-31",
+  "identifiers": [
+    "TIC 233005602",
+    "Gaia DR4 1647117282252534784",
+    "NSVS 1070798",
+    "TYC 4422-1345-1",
+    "2MASS J16093517+7019329"
+  ],
+  "scope": "Candidate timing association only. The EB, astrometric orbit and Gaia radial-velocity solution were previously published.",
+  "results": [
+    [
+      "Gaia DR4",
+      "NSS EclipsingBinary and Orbital. RVS orbit also present."
+    ],
+    [
+      "SIMBAD",
+      "TYC 4422-1345-1 stellar entry."
+    ],
+    [
+      "VSX",
+      "NSVS 1070798, EW at 0.35993416 d."
+    ],
+    [
+      "Skydex",
+      "Index plus 263 cached related pages. No matching claim located. Incomplete tree listing."
+    ],
+    [
+      "Skydex 74",
+      "No ID match. Nearest row in arcsec: 67069.36"
+    ],
+    [
+      "Multiple Star Catalog J/ApJS/235/6",
+      "Nearest record 6143 arcsec using the table in the Roberts archive."
+    ],
+    [
+      "Roberts 10.5281/zenodo.25149326",
+      "ID in legacy cht_gs.csv. No match in 1839 tested or the claimed sample."
+    ],
+    [
+      "GAMS",
+      "Candidate compatible with a main-sequence companion. No specific eclipse-timing attribution located."
+    ],
+    [
+      "VizieR",
+      "No lead match located in J/ApJS/259/66 or J/A+A/670/A75. Other attempted table queries including J/MNRAS/527/3995 unavailable."
+    ],
+    [
+      "arXiv",
+      "No exact target hit located in metadata and downloaded text searches. Supplement coverage incomplete."
+    ],
+    [
+      "Local claims and X index",
+      "No exact identifier claim found. No claims within 12 arcsec in inspected index."
+    ],
+    [
+      "OpenAlex",
+      "HTTP 429. Direct query incomplete."
+    ],
+    [
+      "DESI DR1 and APOGEE DR17",
+      "No match located in the viewer box or the III/286 cone query."
+    ]
+  ],
+  "paper_texts": [
+    "2111.10074",
+    "2202.05790",
+    "2204.02539",
+    "2205.03934",
+    "2212.02903",
+    "2301.13521",
+    "2301.13810",
+    "2309.14200",
+    "2402.01486",
+    "2403.12041",
+    "2403.16657",
+    "2504.12239",
+    "2504.17298",
+    "2510.04565",
+    "2510.27470",
+    "2604.04004",
+    "2605.20080",
+    "2608.13034",
+    "2608.22935",
+    "2608.26931",
+    "2609.25332",
+    "2610.31200",
+    "2611.41608"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "astrometry": {
+    "period": 198.7751187906985,
+    "period_error": 0.62610495,
+    "eccentricity": 0.3880017805019337,
+    "eccentricity_error": 0.08754083,
+    "arg_periastron": 139.2314418427198,
+    "arg_periastron_error": 15.707755,
+    "t_periastron": 63.622702248836106,
+    "t_periastron_error": 7.2512593,
+    "inclination": 132.95918895721067,
+    "inclination_error": 4.5219817,
+    "parallax": 2.3891886262259363,
+    "parallax_error": 0.012942228,
+    "semi_major_axis": 0.35114870539865456,
+    "semi_major_axis_error": 0.019395104,
+    "pos_ascending_node": 57.87344629683759,
+    "pos_ascending_node_error": 9.839608,
+    "tuwe": 1.1753832,
+    "significance": 18.105019,
+    "astrometric_jitter": 0.059628658
+  },
+  "rvs": {
+    "period": 198.622396251562,
+    "period_error": 0.35303536,
+    "eccentricity": 0.2769304505351477,
+    "eccentricity_error": 0.056194328,
+    "arg_periastron": 155.96299701787706,
+    "arg_periastron_error": 13.185888,
+    "t_periastron": 71.95510163110134,
+    "t_periastron_error": 6.353372,
+    "inclination": 135.5999249587501,
+    "inclination_error": 2.888057,
+    "semi_amplitude_primary": 5.223272,
+    "semi_amplitude_primary_error": 1.0357845
+  },
+  "source": {
+    "ra": 242.39636740421517,
+    "dec": 70.32595000638935,
+    "pmra": -14.066542217196849,
+    "pmdec": 16.14164234160959,
+    "ipd_frac_multi_peak": 0.0,
+    "phot_g_mean_mag": 11.163241,
+    "phot_bp_mean_mag": 11.340529,
+    "phot_rp_mean_mag": 10.818041,
+    "ag": 0.0806,
+    "teff": 6914.8267,
+    "source_id": "1647117282252534784",
+    "TIC": 233005602,
+    "ruwe": null
+  }
+}

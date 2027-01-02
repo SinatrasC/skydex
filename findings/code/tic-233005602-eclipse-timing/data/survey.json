@@ -1,0 +1,69 @@
+{
+  "single_TIC": 4572,
+  "at_least_six": 1887,
+  "DR4_matches": 620,
+  "shortlist": 340,
+  "preliminary_exclusions": 28,
+  "held_before_final_scan": 10,
+  "reserves": [
+    32,
+    40
+  ],
+  "processed": {
+    "targets": 374,
+    "sector_visits": 2953,
+    "SPOC": 1172,
+    "QLP": 1781,
+    "primary": 57082,
+    "secondary": 54921,
+    "both": 361,
+    "at_least_four_pairs": 353,
+    "primary_slopes": 372,
+    "secondary_slopes": 359,
+    "first_btjd": 1325.3047140319377,
+    "last_btjd": 4345.232955671877
+  },
+  "after_holds": {
+    "targets": 320,
+    "sector_visits": 2502,
+    "SPOC": 888,
+    "QLP": 1614,
+    "primary": 47603,
+    "secondary": 45581,
+    "both": 308,
+    "at_least_four_pairs": 301,
+    "primary_slopes": 318,
+    "secondary_slopes": 306,
+    "first_btjd": 1325.304777112027,
+    "last_btjd": 4260.329447030635
+  },
+  "Gaia_led": {
+    "nss_parent": 419,
+    "high_latitude": 249,
+    "TIC_matches": 235,
+    "SPOC_covered": 16,
+    "examined": 14,
+    "with_event_times": 13,
+    "lead_sectors": 41,
+    "lead_paired_blocks": 163,
+    "lead_events": 3827,
+    "sector_visits": 213
+  },
+  "rejected_after_pixel_test": {
+    "TIC": 260370473,
+    "reason": "Off-target primary and secondary difference peaks at stamp edges",
+    "S61_offsets_px": [
+      5.248,
+      5.253
+    ],
+    "S62_offsets_px": [
+      3.583,
+      3.584
+    ]
+  },
+  "lead_event_median_crosscheck": {
+    "sectors": 31,
+    "period_d": 198.51239188,
+    "light_seconds": 44.79790678
+  }
+}
