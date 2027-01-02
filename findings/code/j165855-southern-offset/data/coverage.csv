@@ -1,0 +1,10 @@
+facility,selection,result
+Chandra,pointings near source,14800 and 21002; both detected and exposure-checked; no non-detection limit needed
+XMM Newton,public pointing centers within 24 arcmin,no rows; no flux limit
+Hubble,MAST CAOM 1.8 arcsec cone,no HST rows
+Euclid,IRSA DR1 MER wide 10.8 arcsec cone,no catalog rows; image coverage unverified
+Roman,P1400 index within one degree in each coordinate,no skycell centers
+Legacy Surveys DR10,local image check,blank JPEG and unavailable FITS
+Legacy Surveys DR11,grz FITS plus model and residual,usable
+VISTA VHS,J and Ks HiPS plus DR5 table,usable; nearby second source
+AllWISE,W1 W2 HiPS and profile photometry,halo flags and blending

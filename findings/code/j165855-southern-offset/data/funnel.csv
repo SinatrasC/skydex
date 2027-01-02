@@ -1,0 +1,39 @@
+catalog,unit,step,count
+4XMM-DR14,detections,full; unique DETID,1035832
+4XMM-DR14,sources,full; unique SRCID,692109
+4XMM-DR14,observations,full,13864
+4XMM-DR14,detections,clean point sources; positive flux and error; off axis <10 arcmin; at least one mask >=0.9,378224
+4XMM-DR14,sources,clean before SNR cut,306777
+4XMM-DR14,detections,clean and VAR_FLAG,1515
+4XMM-DR14,sources,flux SNR >=2 and ratio >30 in distinct visits,18
+4XMM-DR14,sources,of these within 20 arcsec of EXOD DR1,5
+4XMM-DR14,sources,VAR_FLAG and maximum fractional variability >1 proxy,571
+4XMM-DR14,sources,of these within 20 arcsec of EXOD DR1,309
+4XMM-DR14,sources,high latitude untyped or X or galaxy proxy subset queried in Gaia,109
+4XMM-DR14,sources,rapid shortlist with public camera light curves recovered,7
+CSC2.1,master sources,full; unique name,407806
+CSC2.1,master sources,clean master flags,357312
+CSC2.1,observation-source rows,server count before cuts,2143847
+CSC2.1,observation-source rows,geometric and instrument quality cuts on server,236887
+CSC2.1,associations,six complete sky slices,237131
+CSC2.1,associations,unique association type u,236646
+CSC2.1,sources,clean and SNR >=2; two or more visits; flux ratio >30,101
+CSC2.1,sources,after initial ULX lists and literal prior-name test,99
+CSC2.1,sources,peak SNR >=4 with positive lower bounds in both epochs,24
+CSC2.1,sources,subset with raw-event count check,8
+CSC2.1,associations,intra index >=6 and max/min >10,829
+CSC2.1,sources,intra shortlist before latitude cut,816
+CSC2.1,sources,high latitude clean intra shortlist queried in Gaia,212
+CSC2.1,visits,additional selected burst event checks,23
+HECATE,galaxies,v1.1 before distance and velocity cuts,204733
+CSC2.1 master,pairs,within 30 arcsec,3375
+CSC2.1 master,pairs,offset and native band luminosity cuts,98
+CSC2.1 epochs,pairs,within 30 arcsec,1019
+CSC2.1 epochs,pairs,offset and native band luminosity cuts,48
+CSC2.1 union,pairs,deduplicated after initial veto,87
+4XMM-DR14,pairs,within 30 arcsec,757
+4XMM-DR14,pairs,offset and native band luminosity cuts,111
+4XMM-DR14,pairs,after initial veto,99
+EXOD DR1,sources,complete distinct records in merged table,32247
+Sprint,candidates,provisional association retained,1
+Sprint,objects,secure new transient or HLX,0

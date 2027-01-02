@@ -1,0 +1,23 @@
+check,radius_arcsec,result,evidence
+CSC 2.1,0,known source,2CXO J165855.2-600828; catalogued X-rays; test is an association
+4XMM DR14,30,none,no matching row; no public XSA aim point within 24 arcmin
+HECATE and NED,16.04,nearby galaxy,PGC 4077478; 2MASX J16585305-6008300; 6dF galaxy redshift only
+NED TAP,10.8,two rows,CSC source and WISEA J165855.20-600827.9; neither has redshift
+VISTA VHS DR5,9,galaxy-like,473563712249 at 0.207 arcsec; no membership measurement
+Gaia DR4,5,none,nearest in surrounding query 10.32 arcsec
+Gaia DR3,5,none,I/355/gaiadr3
+VSX,12,none,B/vsx/vsx
+Milliquas,12,none,VII/290/catalog
+live SIMBAD,10.8,none,TAP basic; no offline SIMBAD used
+TNS,10,none returned,CSV header only; limited public query
+HEASARC CXOGSGSRC,6,none,Wang catalog crossmatch with shortlisted fields
+Walton 2022,8,none,J/MNRAS/509/1587/master; nearest tested position 236.24 arcsec
+Barrows 2019,8,none,J/ApJ/882/181/hlx; 169 entries
+Tranin 2024,8,none,J/A+A/681/A16/tablea1 and tablea2
+EXOD DR1,20,none,J/A+A/697/A50/exoddr1u; nearest 2522.51 arcsec
+CuDiDi,20,none,1420 records; nearest 12728 arcsec
+Named benchmark veto,,distinct,ESO 243-49 HLX-1; M82 X-1; 3XMM J215022.4-055108
+Skydex,,no literal overlap,cached and live indexes plus five individual entries; alias completeness unproven
+Literature search,,incomplete,exact X-ray and host names; no positive prior HLX hit; no exhaustive designation search
+TRANX and Lin 2020,,unresolved,no independent complete machine-readable lists verified; no novelty clearance
+Decision,,hold,galaxy-like resolved counterpart; no redshift for X-ray counterpart; background AGN possible
