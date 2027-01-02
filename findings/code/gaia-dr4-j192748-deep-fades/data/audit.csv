@@ -1,0 +1,33 @@
+key,source_id,decision,vsx_name,claims_id,claims_wise,claims_tmass,I_358,II_366,J_ApJS_249_18,J_AJ_156_241,J_A+A_674_A22,J_A+A_677_A137,livevsx,lamost,spicy
+46520843,4652084347716509824,"Reject. OGLE Mira within 1 arcsec, large infrared oscillation.",,0,0,0,,,,,,,0,0,0
+J1901,4085410790748470272,Recovery. Prior three-transient report includes this Gaia ID.,,1,1,0,0,0,0,1,0,0,0,0,0
+46622113,4662211360864511872,Reject. MSX long-period variable and compatible optical and IR cycles.,,0,0,0,,,,,,,0,0,0
+59807568,5980756876188417408,"Reject. Long-period flag, subarcsecond companion and WISE artifacts.",,0,0,0,0,0,0,0,0,0,0,0,0
+46598874,4659887478649971712,Reject. Cataloged long-period variable with strong G and IR cycles.,,0,0,0,,,,,,,0,0,0
+67563630,6756363029863841664,"Reject. ASASSN-V Mira in VSX, catalog period 439 days.",ASASSN-V J191039.87-322837.3,0,0,0,,,,,,,1,0,0
+J1927,4319770358488364032,"Primary. Independent fades, weak color trend and modest IR variability. Blend and young star remain possible.",,0,0,0,0,0,0,0,0,0,0,0,0
+56191472,5619147254285822592,Hold. Strong blueward drift during fades and only 11 clean IR visits. No carbon proof.,,0,0,0,,,,,,,0,0,0
+46584189,4658418973462950144,Reject. OGLE Mira and matching approximately 500 day variability.,,0,0,0,,,,,,,0,0,0
+61313426,6131342685813684736,"Hold. Long-period flag, reduced G span falls below selection threshold.",,0,0,0,,,,,,,0,0,0
+55975069,5597506975663461376,Hold. Reduced G span below threshold and blueward drift.,,0,0,0,,,,,,,0,0,0
+59327085,5932708596000304512,"Hold. No usable IR seasons, diffraction flags in W1 and W2.",,0,0,0,,,,,,,0,0,0
+40899542,4089954282033579648,Comparison. Strong reddening with deep G fades. WISE deblending and distant cold dust interpretation unresolved.,,0,0,0,0,0,0,0,0,0,0,0,0
+67313233,6731323301805402496,Hold. Moderate infrared variability. No second clean optical series or carbon proof.,,0,0,0,0,0,0,0,0,0,0,0,0
+56158031,5615803124030752512,Hold. Blueward color trend and limited independent optical coverage.,,0,0,0,,,,,,,0,0,0
+59377397,5937739755023677568,Reject. Six nearby SPICY sources and subarcsecond blend.,,0,0,0,,,,,,,0,0,6
+43206684,4320668418964050176,Reject. Strong long-period G signal and nearby SPICY objects.,,0,0,0,,,,,,,0,0,2
+17153059,1715305999814647040,Reject from RCB sample. Strong 6566 A emission. DESI galaxy solution lacks supporting doublet.,,0,0,0,0,0,0,0,0,0,0,0,0
+20191515,2019151506984139520,Reject. OH source and pronounced long-period variability.,,0,0,0,,,,,,,0,0,0
+58856651,5885665166312213376,Reject. SIMBAD young-star candidate with ten nearby SPICY sources.,,0,0,0,,,,,,,0,0,10
+58811660,5881166033469644288,Reject. Long-period flag and very red infrared source. No clean W visits.,,0,0,0,,,,,,,0,0,0
+18253583,1825358322006500736,"Reject. Highly coherent approximately 601 day signal, likely pulsation.",,0,0,0,,,,,,,0,0,0
+60284866,6028486641633894144,"Hold. Long-period flag, close companion and only three IR visits.",,0,0,0,,,,,,,0,0,0
+40909103,4090910376119894400,Reject. Strong approximately 453 day signal and very red source.,,0,0,0,,,,,,,0,0,0
+18244995,1824499500364875392,Hold. WISE halo flags and no clean W visits. Ambiguous optical colors.,,0,0,0,,,,,,,0,0,
+58307293,5830729339150263040,Hold. Nearest field peak in K and WISE diffraction or persistence flags.,,0,0,0,,,,,,,,,
+40661838,4066183802723969408,Reject. Strong approximately 423 day G signal.,,0,0,0,,,,,,,,,
+46875092,4687509203609833600,Reject. OGLE SMC Mira close by and large IR modulation.,,0,0,0,,,,,,,,,
+40959757,4095975727403552768,"Reject. Close companion, WISE halo flags and long-period variability.",,0,0,0,,,,,,,,,
+SU Tau,3398501003057791360,Positive control. Large range and strong Ca triplet.,,,,,,,,,,,,,
+R CrB,1224565824009709312,"Positive control. Large range and strong Ca triplet, bright IR photometry flagged.",R CrB,,,,,,,,,,,,
+RY Sgr,6744092754972174848,Positive control. Modest sampled depth. No retained paired IR visits.,,,,,,,,,,,,,
