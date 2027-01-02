@@ -1,0 +1,32 @@
+{
+  "source": "https://s3.amazonaws.com/msaexp-nirspec/extractions/dja_msaexp_emission_lines_v4.6.csv.gz",
+  "sha256": "ee64bb460f417d3fcf96fc53818c06ca0e27d784833063ae8eb48feb18c6ddf3",
+  "rows": 99478,
+  "gratings": {
+    "PRISM": 47616,
+    "G395M": 16054,
+    "G395H": 9670,
+    "G140M": 9102,
+    "G235M": 8931,
+    "G235H": 6859,
+    "G140H": 1246
+  },
+  "grade3": 48636,
+  "grade3_zline_gt_2.5": 28624,
+  "grade3_zbest_gt_2.5": 28615,
+  "z_gt_4": 13680,
+  "z_gt_4_any_NIV_or_NIII_snr_ge5": 29,
+  "z_gt_4_both_NIV_NIII_snr_ge5": 4,
+  "z_gt_4_both_HeII_CIV_snr_ge5": 12,
+  "G395M_H": 7943,
+  "G395M_H_Halpha_or_Hbeta_snr_ge7": 4750,
+  "plus_F150W_F200W_gt1_and_F444W_F277W_gt2": 145,
+  "z_gt_5": 8593,
+  "z_gt_5_O5007_gt10_Hb_gt5_each_EW_positive_rest_sum_gt3000": 565,
+  "of_which_PRISM": 340,
+  "PRISM_and_Hb_gt11_and_DJA_F444W_notna_exact_position_dedup": 103,
+  "ned_and_simbad_both_empty": 11,
+  "query_errors": 0,
+  "target_prism_rank_by_Hb_in_103": 11,
+  "chosen": "two spectral modes, nod negatives, reproducible EW and PRIMER colour excess. Known survey source. No priority claim."
+}

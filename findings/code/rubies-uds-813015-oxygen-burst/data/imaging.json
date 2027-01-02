@@ -1,0 +1,145 @@
+{
+  "F090W": {
+    "s3key": "jwst/public/jw01837/L3/t/o001/jw01837-o001_t001_nircam_clear-f090w_i2d.fits",
+    "origin": [
+      9744,
+      10222
+    ],
+    "pixar_sr": 2.29161621040623e-14,
+    "exptime": 18424.296000000013,
+    "ee50_80_arcsec": [
+      0.034,
+      0.157
+    ]
+  },
+  "F115W": {
+    "s3key": "jwst/public/jw01837/L3/t/o001/jw01837-o001_t001_nircam_clear-f115w_i2d.fits",
+    "origin": [
+      9744,
+      10223
+    ],
+    "pixar_sr": 2.29151139263744e-14,
+    "exptime": 18424.296000000013,
+    "ee50_80_arcsec": [
+      0.029,
+      0.148
+    ]
+  },
+  "F150W": {
+    "s3key": "jwst/public/jw01837/L3/t/o001/jw01837-o001_t001_nircam_clear-f150w_i2d.fits",
+    "origin": [
+      9745,
+      10222
+    ],
+    "pixar_sr": 2.29150819698515e-14,
+    "exptime": 18424.296000000013,
+    "ee50_80_arcsec": [
+      0.032,
+      0.121
+    ]
+  },
+  "F200W": {
+    "s3key": "jwst/public/jw01837/L3/t/o001/jw01837-o001_t001_nircam_clear-f200w_i2d.fits",
+    "origin": [
+      9747,
+      10226
+    ],
+    "pixar_sr": 2.29171866528198e-14,
+    "exptime": 18424.296000000013,
+    "ee50_80_arcsec": [
+      0.04,
+      0.144
+    ]
+  },
+  "F277W": {
+    "s3key": "jwst/public/jw01837/L3/t/o001/jw01837-o001_t001_nircam_clear-f277w_i2d.fits",
+    "origin": [
+      4732,
+      5063
+    ],
+    "pixar_sr": 9.2994009749019e-14,
+    "exptime": 18424.296000000013,
+    "ee50_80_arcsec": [
+      0.054,
+      0.192
+    ]
+  },
+  "F356W": {
+    "s3key": "jwst/public/jw01837/L3/t/o001/jw01837-o001_t001_nircam_clear-f356w_i2d.fits",
+    "origin": [
+      4733,
+      5063
+    ],
+    "pixar_sr": 9.29929930688026e-14,
+    "exptime": 18424.296000000013,
+    "ee50_80_arcsec": [
+      0.069,
+      0.23
+    ]
+  },
+  "F410M": {
+    "s3key": "jwst/public/jw01837/L3/t/o001/jw01837-o001_t001_nircam_clear-f410m_i2d.fits",
+    "origin": [
+      4733,
+      5063
+    ],
+    "pixar_sr": 9.30015754047252e-14,
+    "exptime": 18424.296000000013,
+    "ee50_80_arcsec": [
+      0.079,
+      0.258
+    ]
+  },
+  "F444W": {
+    "s3key": "jwst/public/jw01837/L3/t/o001/jw01837-o001_t001_nircam_clear-f444w_i2d.fits",
+    "origin": [
+      4732,
+      5063
+    ],
+    "pixar_sr": 9.30070997697813e-14,
+    "exptime": 18424.296000000013,
+    "ee50_80_arcsec": [
+      0.085,
+      0.276
+    ]
+  },
+  "F300M": {
+    "s3key": "jwst/public/jw07814/L3/t/o001/jw07814-o001_t001_nircam_clear-f300m_i2d.fits",
+    "origin": [
+      4733,
+      5061
+    ],
+    "pixar_sr": 9.29933908257584e-14,
+    "exptime": 29569.049999999963,
+    "ee50_80_arcsec": [
+      0.059,
+      0.2
+    ]
+  },
+  "F360M": {
+    "s3key": "jwst/public/jw07814/L3/t/o001/jw07814-o001_t001_nircam_clear-f360m_i2d.fits",
+    "origin": [
+      4734,
+      5061
+    ],
+    "pixar_sr": 9.29887623434092e-14,
+    "exptime": 29569.049999999963,
+    "ee50_80_arcsec": [
+      0.071,
+      0.234
+    ]
+  },
+  "F460M": {
+    "s3key": "jwst/public/jw07814/L3/t/o001/jw07814-o001_t001_nircam_clear-f460m_i2d.fits",
+    "origin": [
+      4732,
+      5060
+    ],
+    "pixar_sr": 9.30113150347987e-14,
+    "exptime": 29569.049999999963,
+    "ee50_80_arcsec": [
+      0.09,
+      0.29
+    ]
+  }
+}

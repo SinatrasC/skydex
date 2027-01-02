@@ -1,0 +1,41 @@
+{
+  "G395M": {
+    "file": "rubies-uds43-v4_g395m-f290lp_4233_813015.spec.fits",
+    "url": "https://s3.amazonaws.com/msaexp-nirspec/extractions/rubies-uds43-v4/rubies-uds43-v4_g395m-f290lp_4233_813015.spec.fits",
+    "z": 7.39433,
+    "z_best": 7.39433,
+    "ra": 34.3298746,
+    "dec": -5.3012049,
+    "grade": 3.0,
+    "exposure_s": 2844.834,
+    "ytrace": 15.0,
+    "nod_px": 5.097464690103937,
+    "offsets": [
+      152.37376,
+      152.9027344,
+      151.8447397,
+      152.37376,
+      152.9027344,
+      151.8447397
+    ],
+    "median_path_corr": 1.303150622098995
+  },
+  "PRISM": {
+    "file": "rubies-uds43-v4_prism-clear_4233_813015.spec.fits",
+    "url": "https://s3.amazonaws.com/msaexp-nirspec/extractions/rubies-uds43-v4/rubies-uds43-v4_prism-clear_4233_813015.spec.fits",
+    "z": 7.398808,
+    "z_best": 7.39433,
+    "ra": 34.3298746,
+    "dec": -5.3012049,
+    "grade": 3.0,
+    "exposure_s": 2844.834,
+    "ytrace": 15.0,
+    "nod_px": 5.0966872440136335,
+    "offsets": [
+      152.37376,
+      152.9027344,
+      151.8447397
+    ],
+    "median_path_corr": 1.303766183499876
+  }
+}

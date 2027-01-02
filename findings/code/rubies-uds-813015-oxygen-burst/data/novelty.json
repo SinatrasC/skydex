@@ -1,0 +1,78 @@
+{
+  "as_of": "2026-12-31",
+  "radius_arcsec": 2,
+  "ra": 34.3298746,
+  "dec": -5.3012049,
+  "PID": 4233,
+  "MSA_ID": 813015,
+  "DJA": [
+    "rubies-uds43-v4_g395m-f290lp_4233_813015.spec.fits",
+    "rubies-uds43-v4_prism-clear_4233_813015.spec.fits"
+  ],
+  "DJA_phot_id": 12257,
+  "NED": [
+    [
+      "S-CANDELS J021719.20-051803.8",
+      34.33,
+      -5.30106,
+      null
+    ]
+  ],
+  "NED_offset_as": 0.6885976696716165,
+  "NED_note": "Single Spitzer position. Its association is unresolved. No separate bright F410M peak there.",
+  "SIMBAD": [],
+  "VizieR": {
+    "host": "vizier.china-vo.org",
+    "general_cone": "610 catalogues examined per header, no data rows. Mirror completeness uncertain.",
+    "targeted_no_rows": [
+      "J/ApJS/225/27",
+      "J/ApJS/214/24",
+      "II/359"
+    ],
+    "unavailable": [
+      "J/ApJS/216/18",
+      "J/ApJS/236/6"
+    ]
+  },
+  "arXiv": "(813015 OR 34.32987) AND (JWST OR NIRSpec OR 4233) metadata: zero. Full HTML substring results below.",
+  "OpenAlex": "813015 AND (JWST OR 4233) one unrelated reactor report. Rounded coordinates 34.32987 AND -5.30120 zero. Later supplemental requests HTTP 429.",
+  "ADS": "API HTTP 401, public site returned only app shell. ADS and SciX site-restricted web searches by 813015, RUBIES, JWST, 4233 yielded no exact match. Not a full ADS clearance.",
+  "exact_tokens": [
+    "813015",
+    "34.32987",
+    "021719.17",
+    "-5.30120"
+  ],
+  "substring_hits": {
+    "dja-v46-delta-boss-protocluster-lyc-audit": [],
+    "sdss-dr17-four-lowz-little-red-dots": [],
+    "desi-j132643-lowz-lrd-candidate": [],
+    "desi-dr1-southern-three-lowz-little-red-dots": [],
+    "jwst-rubies-five-highz-spectroscopic-pairs": [],
+    "arxiv2409.05948": [],
+    "arxiv2506.05459": [],
+    "arxiv2610.15901": [],
+    "arxiv2611.08563": [],
+    "arxiv2612.20217": [],
+    "arxiv2612.29432": [],
+    "sindex": [],
+    "wave46_cache": []
+  },
+  "web_queries": [
+    "813015 RUBIES UDS 4233 JWST",
+    "34.32987 -5.3012 PRIMER UDS",
+    "J021719.17-051804.3",
+    "7.3943 7.394 7.399 UDS RUBIES [O III] NIRSpec"
+  ],
+  "exclusions": {
+    "GN-z11": "control, GOODS-N",
+    "CEERS-1019": "EGS, 215.03539 +52.89067",
+    "GS-NDG-9422": "GOODS-S",
+    "A2744-QSO1": "Abell 2744",
+    "UNCOVER-20466": "Abell 2744",
+    "DIVER 1066305": "arXiv:2612.19264 Table 4",
+    "DIVER 1081060": "arXiv:2504.08028 Fig A.1",
+    "DIVER 1020827": "NED JADES-GN J189.12124+62.29358, z=5.300"
+  },
+  "decision": "Local candidate characterization of a catalogued source. Prior EW catalog inclusion, unindexed tables and aliases remain possible. No claim of first discovery."
+}
