@@ -1,0 +1,67 @@
+{
+  "scope": "Evidence for classification, no priority or orbital discovery claim. Literature checks through 2026-12-31.",
+  "PG 0226+151": {
+    "Gaia_DR4": "76147158818012928",
+    "TIC": "257841781",
+    "PS1": "126410372073571920",
+    "vsx_nearest_arcsec": 975.21,
+    "simbad": "PG 0226+151, HS*, sdOC, 15 bibliographic links. The older type disagrees with the MWDD DO interpretation.",
+    "gaia": "Absent from DR4 VariEclipsingBinary, VariShortTimescale, VariCompactCompanion in the relevant source partition. VariClassifierResult top label WD. G epoch series extracted separately from ESA.",
+    "followup": "SDSS DR17 and DR19 cone queries returned no spectrum. DESI TAP pool timeout, ESA XP HTTP 500. No radial-velocity verification.",
+    "images": "Legacy Surveys DR10 central source at 0.12 arcsec/pixel. PS1 DR2 mean table has only one object within 10 arcsec with at least three detections. TESS sector 70 target coordinate (5.37,5.47) and template peak (5,5) in zero-based pixels. Pixel result depends on detrending.",
+    "pixel_archive": "https://stpubdata.s3.amazonaws.com/tess/public/tid/s0070/0000/0002/5784/1781/tess2023263165758-s0070-0000000257841781-0265-s_tp.fits",
+    "pixel_md5": "7c1258b628907cb82c065eb7198902c2",
+    "signal_interpretation": "Recurrent double wave. Rotation possible. No confirmation of magnetism, mass transfer, orbital timing or discovery priority."
+  },
+  "comparison_catalogues": [
+    [
+      "https://arxiv.org/abs/2009.02567",
+      "15 systems, Table 1. Table 3 periods for the three controls."
+    ],
+    [
+      "https://zenodo.org/records/18842123",
+      "153 mass-transferring systems"
+    ],
+    [
+      "https://janvanroestel.github.io/eclipsingWD-explorer/data.js",
+      "1,349 published objects in explorer. ZTFJ1350+2555 matches the 105.5023 min BLS recovery."
+    ],
+    [
+      "https://zenodo.org/records/21980866",
+      "147 candidates and 209 reference binaries"
+    ],
+    [
+      "https://skydex.org/llms.txt",
+      "Index plus targeted full entries and named survey tables. Not an exhaustive search of every file."
+    ],
+    [
+      "https://skydex.org/tess-20s-sub10min-compact-binary-survey",
+      "Explicit veto, including prior rejected TIC 156073827 and known DAV TIC 1102346472."
+    ],
+    [
+      "https://skydex.org/elg-56-wdj085921",
+      "Identity veto"
+    ],
+    [
+      "https://skydex.org/desi-dr1-gaia-dr4-compact-binary-survey",
+      "Identifier veto including both tiers"
+    ],
+    [
+      "https://skydex.org/cool-fast-cycles",
+      "J0341+1908 already reported"
+    ],
+    [
+      "https://arxiv.org/abs/1511.07320",
+      "J1529+2928 known spotted WD"
+    ],
+    [
+      "https://iopscience.iop.org/article/10.3847/1538-4357/ab72ff",
+      "J2130 prior mass, inclination, radius, velocity and orbital geometry"
+    ],
+    [
+      "https://arxiv.org/abs/1803.01944",
+      "LISA four-year analytic noise curve"
+    ]
+  ],
+  "method": "Coordinate and identifier checks in named catalogues, direct name variants in the literature and targeted Skydex checks. No broad claim of catalogue completeness."
+}
